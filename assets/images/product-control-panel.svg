@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="cpTitle">
+  <title id="cpTitle">Digital LCD control panel close-up</title>
+  <desc id="cpDesc">Close-up of the red dent puller control panel with green LCD display, mode buttons and power dial.</desc>
+  <defs>
+    <linearGradient id="cpRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8443C"/>
+      <stop offset="50%" stop-color="#D32F2F"/>
+      <stop offset="100%" stop-color="#9E1C1C"/>
+    </linearGradient>
+    <linearGradient id="cpPanel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2A2F38"/>
+      <stop offset="100%" stop-color="#111519"/>
+    </linearGradient>
+    <linearGradient id="cpScreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#16482A"/>
+      <stop offset="100%" stop-color="#05170C"/>
+    </linearGradient>
+    <linearGradient id="cpBrass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2D08A"/>
+      <stop offset="50%" stop-color="#C9A24A"/>
+      <stop offset="100%" stop-color="#8E6B22"/>
+    </linearGradient>
+    <filter id="cpShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#04101F" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="#0A1E38"/>
+  <circle cx="660" cy="80" r="230" fill="#0756A8" opacity="0.16"/>
+  <circle cx="110" cy="540" r="210" fill="#F5B82E" opacity="0.06"/>
+
+  <g filter="url(#cpShadow)">
+    <rect x="80" y="70" width="640" height="460" rx="26" fill="url(#cpRed)"/>
+    <rect x="80" y="70" width="640" height="46" rx="26" fill="#F26B60" opacity="0.55"/>
+
+    <rect x="112" y="132" width="576" height="366" rx="18" fill="url(#cpPanel)" stroke="#4A5058" stroke-width="3"/>
+
+    <text x="146" y="172" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#E9EDF2" letter-spacing="2.4">DIGITAL DENT PULLER</text>
+    <circle cx="636" cy="166" r="7" fill="#3BE08A"/>
+
+    <!-- LCD -->
+    <rect x="146" y="196" width="330" height="180" rx="10" fill="url(#cpScreen)" stroke="#2E6B45" stroke-width="3"/>
+    <text x="172" y="230" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="13" fill="#6BE39A" letter-spacing="2">PULLING POWER</text>
+    <text x="172" y="300" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="62" font-weight="700" fill="#8CFFB8">78<tspan font-size="26" fill="#5FD08C">%</tspan></text>
+    <text x="172" y="334" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="13" fill="#5FD08C" letter-spacing="1.4">MODE: AUTO</text>
+    <text x="172" y="356" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="13" fill="#5FD08C" letter-spacing="1.4">TIME: 0.8 s</text>
+
+    <!-- buttons -->
+    <g>
+      <circle cx="536" cy="238" r="26" fill="#3A3F47" stroke="#5A616B" stroke-width="3"/>
+      <circle cx="536" cy="238" r="9" fill="#6BE39A"/>
+      <circle cx="536" cy="312" r="26" fill="#3A3F47" stroke="#5A616B" stroke-width="3"/>
+      <circle cx="536" cy="312" r="9" fill="#F5B82E"/>
+      <circle cx="536" cy="386" r="26" fill="#3A3F47" stroke="#5A616B" stroke-width="3"/>
+      <circle cx="536" cy="386" r="9" fill="#E8443C"/>
+    </g>
+
+    <!-- knob -->
+    <circle cx="626" cy="238" r="42" fill="#22262C" stroke="#5A616B" stroke-width="3"/>
+    <circle cx="626" cy="238" r="28" fill="url(#cpBrass)"/>
+    <circle cx="626" cy="238" r="10" fill="#22262C"/>
+    <rect x="620" y="206" width="12" height="18" rx="6" fill="#22262C"/>
+
+    <text x="146" y="424" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="13" fill="#8FA0B4" letter-spacing="2.4">PREMIUM GARAGE EQUIPMENT</text>
+    <text x="146" y="452" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="12" fill="#5F6B7A" letter-spacing="1.6">INTELLIGENT DIGITAL CONTROL SYSTEM</text>
+  </g>
+</svg>

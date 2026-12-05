@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="acTitle">
+  <title id="acTitle">Dent pulling accessories kit</title>
+  <desc id="acDesc">Pulling tabs, hooks, brass pulling gun, glue gun and cable supplied with the digital dent puller machine.</desc>
+  <defs>
+    <linearGradient id="acSteel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E3EBF3"/>
+      <stop offset="45%" stop-color="#A9BDD2"/>
+      <stop offset="100%" stop-color="#6E849C"/>
+    </linearGradient>
+    <linearGradient id="acBrass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2D08A"/>
+      <stop offset="50%" stop-color="#C9A24A"/>
+      <stop offset="100%" stop-color="#8E6B22"/>
+    </linearGradient>
+    <linearGradient id="acRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8443C"/>
+      <stop offset="100%" stop-color="#A81F1F"/>
+    </linearGradient>
+    <filter id="acShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#04101F" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="#0A1E38"/>
+  <circle cx="120" cy="90" r="200" fill="#0756A8" opacity="0.18"/>
+  <circle cx="690" cy="520" r="220" fill="#F5B82E" opacity="0.06"/>
+
+  <!-- tray -->
+  <g filter="url(#acShadow)">
+    <rect x="70" y="330" width="660" height="180" rx="22" fill="#15181C" stroke="#3A414C" stroke-width="3"/>
+    <rect x="70" y="330" width="660" height="16" rx="8" fill="#2C3138"/>
+  </g>
+
+  <!-- pulling tabs -->
+  <g filter="url(#acShadow)">
+    <g transform="translate(120 360)">
+      <rect x="0" y="0" width="46" height="70" rx="8" fill="url(#acSteel)"/>
+      <circle cx="23" cy="16" r="7" fill="#0A1E38"/>
+      <rect x="8" y="40" width="30" height="6" rx="3" fill="#8FA6BF"/>
+    </g>
+    <g transform="translate(180 360)">
+      <rect x="0" y="0" width="46" height="70" rx="8" fill="url(#acSteel)"/>
+      <circle cx="23" cy="16" r="7" fill="#0A1E38"/>
+      <rect x="8" y="40" width="30" height="6" rx="3" fill="#8FA6BF"/>
+    </g>
+    <g transform="translate(240 360)">
+      <rect x="0" y="0" width="46" height="70" rx="8" fill="url(#acSteel)"/>
+      <circle cx="23" cy="16" r="7" fill="#0A1E38"/>
+      <rect x="8" y="40" width="30" height="6" rx="3" fill="#8FA6BF"/>
+    </g>
+  </g>
+
+  <!-- hooks -->
+  <g filter="url(#acShadow)">
+    <path d="M330 400v-40a18 18 0 0 1 36 0v40" fill="none" stroke="url(#acSteel)" stroke-width="10" stroke-linecap="round"/>
+    <path d="M390 400v-40a18 18 0 0 1 36 0v40" fill="none" stroke="url(#acSteel)" stroke-width="10" stroke-linecap="round"/>
+    <path d="M450 400v-40a18 18 0 0 1 36 0v40" fill="none" stroke="url(#acSteel)" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <!-- brass pulling gun -->
+  <g transform="translate(520 352) rotate(-6)" filter="url(#acShadow)">
+    <rect x="0" y="0" width="120" height="26" rx="13" fill="url(#acBrass)"/>
+    <rect x="120" y="6" width="44" height="14" rx="7" fill="url(#acBrass)"/>
+    <rect x="164" y="9" width="30" height="8" rx="4" fill="#8E6B22"/>
+    <rect x="-20" y="7" width="24" height="12" rx="6" fill="#2C3138"/>
+    <rect x="34" y="26" width="34" height="20" rx="6" fill="#2C3138"/>
+    <rect x="40" y="46" width="22" height="34" rx="8" fill="#2C3138"/>
+  </g>
+
+  <!-- glue gun -->
+  <g transform="translate(120 430) rotate(-4)" filter="url(#acShadow)">
+    <path d="M0 20h96a20 20 0 0 1 0 40H0z" fill="url(#acRed)"/>
+    <rect x="96" y="30" width="34" height="20" rx="6" fill="url(#acSteel)"/>
+    <path d="M28 60h30l-8 52H36z" fill="#15181C"/>
+  </g>
+
+  <!-- cable coil -->
+  <g transform="translate(470 430)" filter="url(#acShadow)">
+    <circle cx="60" cy="40" r="46" fill="none" stroke="#0B0E11" stroke-width="18"/>
+    <circle cx="60" cy="40" r="46" fill="none" stroke="#2C3138" stroke-width="10"/>
+    <circle cx="60" cy="40" r="22" fill="none" stroke="#0B0E11" stroke-width="16"/>
+    <circle cx="60" cy="40" r="22" fill="none" stroke="#2C3138" stroke-width="9"/>
+  </g>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="trTitle">
+  <title id="trTitle">Trolley frame and wheel detail</title>
+  <desc id="trDesc">Close-up of the black tubular trolley frame, base plate and orange-hubbed caster wheels.</desc>
+  <defs>
+    <linearGradient id="trTube" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3A3F47"/>
+      <stop offset="35%" stop-color="#6B727C"/>
+      <stop offset="65%" stop-color="#2C3138"/>
+      <stop offset="100%" stop-color="#15181C"/>
+    </linearGradient>
+    <radialGradient id="trHub" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#FFA33D"/>
+      <stop offset="100%" stop-color="#E2691A"/>
+    </radialGradient>
+    <linearGradient id="trFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#12305A"/>
+      <stop offset="100%" stop-color="#071C38"/>
+    </linearGradient>
+    <filter id="trShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#04101F" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#trFloor)"/>
+  <circle cx="640" cy="120" r="200" fill="#0756A8" opacity="0.2"/>
+  <circle cx="120" cy="500" r="180" fill="#F5B82E" opacity="0.06"/>
+
+  <g filter="url(#trShadow)">
+    <!-- uprights -->
+    <rect x="150" y="90" width="34" height="330" rx="17" fill="url(#trTube)"/>
+    <rect x="616" y="90" width="34" height="330" rx="17" fill="url(#trTube)"/>
+    <!-- handle -->
+    <path d="M167 100h466" stroke="url(#trTube)" stroke-width="34" stroke-linecap="round"/>
+    <path d="M167 92h466" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.16"/>
+    <!-- base -->
+    <rect x="110" y="400" width="580" height="46" rx="18" fill="#15181C"/>
+    <rect x="110" y="400" width="580" height="12" rx="6" fill="#3A3F47"/>
+    <!-- wheels -->
+    <g>
+      <circle cx="200" cy="490" r="56" fill="#0E1114"/>
+      <circle cx="200" cy="490" r="56" fill="none" stroke="#2C3138" stroke-width="8"/>
+      <circle cx="200" cy="490" r="30" fill="url(#trHub)"/>
+      <circle cx="200" cy="490" r="11" fill="#15181C"/>
+      <circle cx="600" cy="490" r="56" fill="#0E1114"/>
+      <circle cx="600" cy="490" r="56" fill="none" stroke="#2C3138" stroke-width="8"/>
+      <circle cx="600" cy="490" r="30" fill="url(#trHub)"/>
+      <circle cx="600" cy="490" r="11" fill="#15181C"/>
+    </g>
+  </g>
+  <text x="400" y="560" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="16" fill="#8FA0B4" letter-spacing="3">STURDY TROLLEY · EASY MOBILITY</text>
+</svg>
