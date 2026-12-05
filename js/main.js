@@ -225,7 +225,7 @@
       document.body.classList.remove('nav-open');
       window.setTimeout(function () {
         box.hidden = true;
-        img.src = '';
+        img.removeAttribute('src');
       }, 280);
       if (lastFocused) lastFocused.focus();
     };

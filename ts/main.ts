@@ -232,7 +232,7 @@
       document.body.classList.remove('nav-open');
       window.setTimeout(() => {
         box.hidden = true;
-        img.src = '';
+        img.removeAttribute('src');
       }, 280);
       lastFocused?.focus();
     };

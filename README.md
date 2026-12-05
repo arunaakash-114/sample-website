@@ -61,8 +61,8 @@ Or add a `tsconfig.json`:
 
 ## Sections
 
-Hero · Product Features · Technical Specifications · Product Benefits · Gallery (lightbox) ·
-About Us · Why Choose Us · Contact & Enquiry · Footer
+Hero · Product Features · Technical Specifications · Product Benefits · Customer Journey ·
+Gallery (lightbox) · About Us · Why Choose Us · Contact & Enquiry · Footer
 
 ## Design system
 
@@ -85,6 +85,14 @@ Font: **Poppins** (Google Fonts).
 - Enquiry summary handed off to WhatsApp so the form is genuinely actionable without a backend
 - `prefers-reduced-motion` fully respected
 - Lazy loading, semantic HTML5, Open Graph + Product JSON-LD, accessible focus states
+- WhatsApp and social previews use Open Graph/Twitter metadata with a 1200×630 live JPEG image
+
+## Social sharing
+
+The page provides an absolute `og:image` URL, image dimensions and alt text, plus Open Graph and
+Twitter titles/descriptions for link previews. The canonical and `og:url` values currently use
+`https://premiumgarageequipment.com/`; update them to the production domain if the site is deployed
+elsewhere. Social platforms cache link previews, so refresh their URL debugger/cache after changing metadata.
 
 ## Mobile notes
 
